@@ -324,4 +324,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://phuquocbds.surge.sh/bai-viet/ky-nang-doc-ban-do-quy-hoach-qd-150-phu-quoc-cho-moi-gioi.html</loc>
+    <lastmod>2026-11-29T19:00:00+07:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
